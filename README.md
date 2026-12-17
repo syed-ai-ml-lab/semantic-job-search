@@ -25,7 +25,7 @@ Instead of matching only exact keywords, this project uses sentence embeddings a
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/syed-ai-ml-lab/semantic-job-search
 ```
 
 Navigate into the project folder:
@@ -64,3 +64,11 @@ This project currently uses a sample dataset of 30 internship records for demons
 - Using semantic similarity for information retrieval.
 - Implementing cosine similarity.
 - Building a simple search application with Streamlit.
+
+## Screenshots
+
+### Application Interface
+![Semantic Job Search](screenshot%20(2).png)
+
+### Search Results
+![Search Results](screenshot%20(1).png)
